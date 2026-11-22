@@ -11,6 +11,18 @@
    "offerEndsOn": null,
    "offerFirstSeenOn": "2026-11-04",
    "inStock": true
+  },
+  {
+   "storeSlug": "asda",
+   "storeSku": "7504719",
+   "storeUrl": "https://www.asda.com/groceries/product/7504719",
+   "observedAt": "2026-11-22T11:32:43.889Z",
+   "shelfPence": 208,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": true
   }
  ],
  "3": [
@@ -24,6 +36,18 @@
    "offerKind": "shelf_offer",
    "offerEndsOn": null,
    "offerFirstSeenOn": "2026-11-04",
+   "inStock": true
+  },
+  {
+   "storeSlug": "asda",
+   "storeSku": "549486",
+   "storeUrl": "https://www.asda.com/groceries/product/549486",
+   "observedAt": "2026-11-22T11:32:43.889Z",
+   "shelfPence": 388,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
    "inStock": true
   }
  ],
@@ -39,6 +63,18 @@
    "offerEndsOn": null,
    "offerFirstSeenOn": "2026-11-04",
    "inStock": true
+  },
+  {
+   "storeSlug": "asda",
+   "storeSku": "14530",
+   "storeUrl": "https://www.asda.com/groceries/product/14530",
+   "observedAt": "2026-11-22T11:32:43.889Z",
+   "shelfPence": 365,
+   "loyaltyPence": null,
+   "offerKind": "multibuy",
+   "offerEndsOn": "2027-10-18",
+   "offerFirstSeenOn": "2026-11-22",
+   "inStock": true
   }
  ],
  "5": [
@@ -48,6 +84,34 @@
    "storeUrl": "https://groceries.morrisons.com/products/lurpak-slightly-salted-block-butter-500g/105831249",
    "observedAt": "2026-11-04T15:41:42.293Z",
    "shelfPence": 550,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": true
+  }
+ ],
+ "6": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "9344387",
+   "storeUrl": "https://www.asda.com/groceries/product/9344387",
+   "observedAt": "2026-11-22T11:32:43.889Z",
+   "shelfPence": 140,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": true
+  }
+ ],
+ "7": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "3003836",
+   "storeUrl": "https://www.asda.com/groceries/product/3003836",
+   "observedAt": "2026-11-22T11:32:43.890Z",
+   "shelfPence": 330,
    "loyaltyPence": null,
    "offerKind": "shelf",
    "offerEndsOn": null,
@@ -67,6 +131,18 @@
    "offerEndsOn": null,
    "offerFirstSeenOn": null,
    "inStock": true
+  },
+  {
+   "storeSlug": "asda",
+   "storeSku": "3658568",
+   "storeUrl": "https://www.asda.com/groceries/product/3658568",
+   "observedAt": "2026-11-22T11:32:43.890Z",
+   "shelfPence": 350,
+   "loyaltyPence": null,
+   "offerKind": "multibuy",
+   "offerEndsOn": "2028-10-12",
+   "offerFirstSeenOn": "2026-11-22",
+   "inStock": true
   }
  ],
  "10": [
@@ -76,6 +152,18 @@
    "storeUrl": "https://groceries.morrisons.com/products/morrisons-british-beef-steak-mince-5-fat-500g/107778007",
    "observedAt": "2026-11-04T15:41:42.296Z",
    "shelfPence": 505,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": true
+  },
+  {
+   "storeSlug": "asda",
+   "storeSku": "5391423",
+   "storeUrl": "https://www.asda.com/groceries/product/5391423",
+   "observedAt": "2026-11-22T11:32:43.890Z",
+   "shelfPence": 520,
    "loyaltyPence": null,
    "offerKind": "shelf",
    "offerEndsOn": null,
@@ -109,6 +197,46 @@
    "offerEndsOn": null,
    "offerFirstSeenOn": "2026-11-04",
    "inStock": true
+  },
+  {
+   "storeSlug": "asda",
+   "storeSku": "8543",
+   "storeUrl": "https://www.asda.com/groceries/product/8543",
+   "observedAt": "2026-11-22T11:32:43.890Z",
+   "shelfPence": 548,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": true
+  }
+ ],
+ "19": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "7454535",
+   "storeUrl": "https://www.asda.com/groceries/product/7454535",
+   "observedAt": "2026-11-22T11:32:43.891Z",
+   "shelfPence": 475,
+   "loyaltyPence": null,
+   "offerKind": "multibuy",
+   "offerEndsOn": "2026-12-01",
+   "offerFirstSeenOn": "2026-11-22",
+   "inStock": true
+  }
+ ],
+ "20": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "5837829",
+   "storeUrl": "https://www.asda.com/groceries/product/5837829",
+   "observedAt": "2026-11-22T11:32:43.891Z",
+   "shelfPence": 300,
+   "loyaltyPence": null,
+   "offerKind": "rollback",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": "2026-11-22",
+   "inStock": true
   }
  ],
  "21": [
@@ -131,6 +259,18 @@
    "storeSku": "108389100",
    "storeUrl": "https://groceries.morrisons.com/products/morrisons-salad-tomatoes-6-pack/108389100",
    "observedAt": "2026-11-04T15:41:42.299Z",
+   "shelfPence": 99,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": true
+  },
+  {
+   "storeSlug": "asda",
+   "storeSku": "5795224",
+   "storeUrl": "https://www.asda.com/groceries/product/5795224",
+   "observedAt": "2026-11-22T11:32:43.891Z",
    "shelfPence": 99,
    "loyaltyPence": null,
    "offerKind": "shelf",
@@ -165,6 +305,102 @@
    "offerEndsOn": null,
    "offerFirstSeenOn": null,
    "inStock": true
+  },
+  {
+   "storeSlug": "asda",
+   "storeSku": "2110666",
+   "storeUrl": "https://www.asda.com/groceries/product/2110666",
+   "observedAt": "2026-11-22T11:32:43.891Z",
+   "shelfPence": 98,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": true
+  }
+ ],
+ "25": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "150208",
+   "storeUrl": "https://www.asda.com/groceries/product/150208",
+   "observedAt": "2026-11-22T11:32:43.891Z",
+   "shelfPence": 75,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": true
+  }
+ ],
+ "26": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "7333391",
+   "storeUrl": "https://www.asda.com/groceries/product/7333391",
+   "observedAt": "2026-11-22T11:32:43.891Z",
+   "shelfPence": 278,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": false
+  }
+ ],
+ "27": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "7272395",
+   "storeUrl": "https://www.asda.com/groceries/product/7272395",
+   "observedAt": "2026-11-22T11:32:43.891Z",
+   "shelfPence": 200,
+   "loyaltyPence": null,
+   "offerKind": "rollback",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": "2026-11-22",
+   "inStock": true
+  }
+ ],
+ "28": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "6064775",
+   "storeUrl": "https://www.asda.com/groceries/product/6064775",
+   "observedAt": "2026-11-22T11:32:43.891Z",
+   "shelfPence": 600,
+   "loyaltyPence": null,
+   "offerKind": "rollback",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": "2026-11-22",
+   "inStock": true
+  }
+ ],
+ "31": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "9104049",
+   "storeUrl": "https://www.asda.com/groceries/product/9104049",
+   "observedAt": "2026-11-22T11:32:43.892Z",
+   "shelfPence": 332,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": false
+  }
+ ],
+ "33": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "2274729",
+   "storeUrl": "https://www.asda.com/groceries/product/2274729",
+   "observedAt": "2026-11-22T11:32:43.892Z",
+   "shelfPence": 548,
+   "loyaltyPence": null,
+   "offerKind": "rollback",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": "2026-11-22",
+   "inStock": true
   }
  ],
  "34": [
@@ -174,6 +410,32 @@
    "storeUrl": "https://groceries.morrisons.com/products/napolina-chopped-tomatoes-in-a-rich-tomato-juice-4x400g/100366747",
    "observedAt": "2026-11-04T15:41:42.302Z",
    "shelfPence": 350,
+   "loyaltyPence": null,
+   "offerKind": "shelf",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": null,
+   "inStock": true
+  },
+  {
+   "storeSlug": "asda",
+   "storeSku": "3503331",
+   "storeUrl": "https://www.asda.com/groceries/product/3503331",
+   "observedAt": "2026-11-22T11:32:43.892Z",
+   "shelfPence": 250,
+   "loyaltyPence": null,
+   "offerKind": "rollback",
+   "offerEndsOn": null,
+   "offerFirstSeenOn": "2026-11-22",
+   "inStock": true
+  }
+ ],
+ "38": [
+  {
+   "storeSlug": "asda",
+   "storeSku": "9383677",
+   "storeUrl": "https://www.asda.com/groceries/product/9383677",
+   "observedAt": "2026-11-22T11:32:43.892Z",
+   "shelfPence": 825,
    "loyaltyPence": null,
    "offerKind": "shelf",
    "offerEndsOn": null,
