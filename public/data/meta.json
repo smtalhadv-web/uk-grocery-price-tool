@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-11-22T11:32:43.924Z",
+ "generatedAt": "2026-12-12T18:23:52.598Z",
  "runs": [
   {
    "storeSlug": "asda",
    "status": "ok",
-   "fetched": 407,
-   "parsed": 407,
+   "fetched": 410,
+   "parsed": 410,
    "matched": 20,
    "unmatched": 369,
    "note": null,
-   "finishedAt": "2026-11-22T11:32:43.892Z"
+   "finishedAt": "2026-12-12T18:23:52.568Z"
   }
  ],
  "productCount": 40,
