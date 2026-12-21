@@ -13,12 +13,6 @@
  },
  {
   "storeSlug": "asda",
-  "title": "No Added Sugar Baked Beans in a Rich Tomato Sauce 4 x 415g",
-  "bestScore": 0.85,
-  "packLabel": "4X415G"
- },
- {
-  "storeSlug": "asda",
   "title": "Original Breakfast Cereal 48 pack",
   "bestScore": 0.85,
   "packLabel": "48PK"
@@ -88,6 +82,12 @@
   "title": "Peeled Plum Tomatoes in a Rich Tomato Juice 4 x 400g",
   "bestScore": 0.57,
   "packLabel": "4X400G"
+ },
+ {
+  "storeSlug": "asda",
+  "title": "Mega Thick Toastie 800g",
+  "bestScore": 0.45,
+  "packLabel": "800G"
  },
  {
   "storeSlug": "asda",
