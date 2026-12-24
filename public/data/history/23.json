@@ -22,5 +22,11 @@
   "storeSlug": "morrisons",
   "shelfPence": 165,
   "loyaltyPence": null
+ },
+ {
+  "day": "2026-12-24",
+  "storeSlug": "morrisons",
+  "shelfPence": 165,
+  "loyaltyPence": null
  }
 ]

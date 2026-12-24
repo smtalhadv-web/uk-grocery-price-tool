@@ -40,5 +40,17 @@
   "storeSlug": "morrisons",
   "shelfPence": 99,
   "loyaltyPence": null
+ },
+ {
+  "day": "2026-12-24",
+  "storeSlug": "asda",
+  "shelfPence": 99,
+  "loyaltyPence": null
+ },
+ {
+  "day": "2026-12-24",
+  "storeSlug": "morrisons",
+  "shelfPence": 99,
+  "loyaltyPence": null
  }
 ]
